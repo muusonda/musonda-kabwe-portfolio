@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /studio.html
+Disallow: /project-library.json
+Disallow: /versions/
+Disallow: /asset-trash/
+Sitemap: https://musondakabwe.com/sitemap.xml
